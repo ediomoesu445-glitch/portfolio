@@ -104,8 +104,9 @@ Three files make this work:
 - **`api/index.py`** puts `backend/` on the path and mounts the service.
 - **`vercel.json`** ships `backend/**` with the function and rewrites
   `/api/py/*` onto it.
-- **`requirements.txt`** at the root defers to `backend/requirements.txt`
-  with `-r`, so deployed dependencies cannot drift from the tested ones.
+- **`requirements.txt`** at the root lists the runtime packages directly.
+  Vercel's parser rejects `-r` includes, so it cannot defer to
+  `backend/requirements.txt`; keep the two in step by hand.
 
 ### Which implementation actually answers
 

@@ -1,4 +1,8 @@
 # Vercel installs this when building the Python function in api/.
-# It defers to the service's own list rather than restating it, so the
-# deployed dependencies cannot drift from the ones the tests run against.
--r backend/requirements.txt
+# Vercel's parser does not follow "-r" includes, so the runtime packages are
+# listed here directly. Keep them in step with backend/requirements.txt.
+# uvicorn is left out: Vercel runs the ASGI app itself.
+fastapi>=0.118,<1.0
+pydantic>=2.12,<3.0
+pydantic-settings>=2.12,<3.0
+email-validator>=2.2,<3.0
