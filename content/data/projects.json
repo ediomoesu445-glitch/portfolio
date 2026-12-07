@@ -275,6 +275,11 @@
         "label": "Repository",
         "href": "https://github.com/ediomoesu445-glitch/ghost-transaction-detection",
         "kind": "repo"
+      },
+      {
+        "label": "Live demo",
+        "href": "https://ghost-transaction-detection-esu.streamlit.app/",
+        "kind": "demo"
       }
     ],
     "motionAsset": "transaction-graph",
@@ -379,6 +384,11 @@
         "label": "Repository",
         "href": "https://github.com/ediomoesu445-glitch/energy-asset-digital-twin",
         "kind": "repo"
+      },
+      {
+        "label": "Live demo",
+        "href": "https://energy-asset-digital-twin-esu.streamlit.app/",
+        "kind": "demo"
       }
     ],
     "motionAsset": "dashboard-mock",
@@ -481,6 +491,11 @@
         "label": "Repository",
         "href": "https://github.com/ediomoesu445-glitch/CORE-ANOMALY-DETECTION-DEMO",
         "kind": "repo"
+      },
+      {
+        "label": "Live demo",
+        "href": "https://core-anomaly-detection-demo-esu.streamlit.app/",
+        "kind": "demo"
       }
     ],
     "motionAsset": "anomaly-timeseries",
@@ -527,8 +542,148 @@
     "attribution": "Tennessee Eastman Process simulation data: Rieth, C.A., Amsel, B.D., Tran, R., & Cook, M.B. (2017), Harvard Dataverse. Not redistributed here."
   },
   {
-    "slug": "examination-malpractice-study",
+    "slug": "nergy-result-manager",
     "order": 6,
+    "title": "NERGY - Result Management for Nigerian Secondary Schools",
+    "tagline": "Score entry, a four-step approval chain and report cards with QR verification, with AI that only ever suggests.",
+    "identities": [
+      "ai-engineer",
+      "project-manager",
+      "educator"
+    ],
+    "objective": "Get a school's terminal results from a teacher's score sheet to a parent's phone without a figure being changed unseen along the way. The binding constraint is trust: every score, every approval and every correction has to be attributable to a person.",
+    "summary": "A result management system for Nigerian secondary schools, running as a live client demo seeded with a fictional school of 300 students. Teachers enter continuous-assessment and exam scores in a spreadsheet-style grid; sheets move through head-of-department review and the Principal's approval before an admin publishes them; parents and students download report cards on their phones. Dashboards, broadsheets and an AI layer sit on top.",
+    "problem": "Results in many schools travel through paper broadsheets and shared spreadsheets, where a total can be mistyped, a grade recomputed by hand or a score altered after sign-off with no record of who did it. Teachers lose days to arithmetic, and parents have no way to check that a report card is genuine.",
+    "approach": "Treat a result sheet as a document with a lifecycle rather than a table anyone can edit. Sheets move Draft, Submitted, Reviewed, Approved, Published, Locked, and each step belongs to one role. The app computes every total, grade and position itself. AI is confined to drafting: comment suggestions, student summaries, anomaly flags and a plain-English analytics assistant, each of which a member of staff accepts, edits or rejects.",
+    "method": "Next.js App Router with server actions behind a single permission check, on Prisma and PostgreSQL. Every score change and decision is written to an append-only audit log enforced by a database trigger. Report cards are rendered to PDF with a QR code that resolves to a public verification page. Rule-based anomaly checks flag suspicious sheets before review. Without an API key every AI feature falls back to a clearly labelled rule-based version, so the demo works with AI switched off. Workflow, locking, audit and privacy rules are covered by unit and integration tests, with an end-to-end run of the demo story.",
+    "outcome": "A deployed demo with one-click accounts for each role, from teacher to parent. The demo data resets every night and refuses changes that would spoil it for the next visitor. It is a demonstration build on fictional data, not yet a system of record for a real school.",
+    "nextSteps": [
+      "Run the AI features against a live model and review the output with teachers - so far they have been exercised in their rule-based fallback mode and with mocked responses.",
+      "Pilot one term with a real school, on that school's own grading scheme and class structure.",
+      "Add bulk import of students and historical results from the spreadsheets schools already keep."
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Prisma",
+      "PostgreSQL",
+      "Auth.js",
+      "Anthropic SDK",
+      "Recharts",
+      "Vitest",
+      "Playwright"
+    ],
+    "metrics": [
+      {
+        "label": "Workflow states",
+        "value": "6",
+        "method": "Draft, Submitted, Reviewed, Approved, Published, Locked - each transition restricted to one role."
+      },
+      {
+        "label": "Demo roles",
+        "value": "7",
+        "method": "Teacher, Head of Department, Principal, School Admin, Student, Parent and Super Admin accounts in the live demo."
+      },
+      {
+        "label": "Seeded students",
+        "value": "300",
+        "method": "Fictional Greenfield Model College, 2025/2026 session: JSS1 to SS3, two arms each, 25 students per arm."
+      },
+      {
+        "label": "Data models",
+        "value": "33",
+        "method": "Models in the Prisma schema."
+      }
+    ],
+    "links": [
+      {
+        "label": "Repository",
+        "href": "https://github.com/ediomoesu445-glitch/NERGY-RESULT-MANAGER",
+        "kind": "repo"
+      },
+      {
+        "label": "Live demo",
+        "href": "https://nergy-pi.vercel.app",
+        "kind": "demo"
+      }
+    ],
+    "status": "shipped",
+    "date": "2026-12",
+    "featured": true,
+    "caveat": "A client demo on fictional data. The school, its students and their results are seeded, not real, and no figure here describes use by an actual school."
+  },
+  {
+    "slug": "powerfashion-storefront",
+    "order": 7,
+    "title": "PowerFashion - Storefront & Admin for a Fashion House",
+    "tagline": "Ready-to-wear shop, bespoke booking, card checkout and a full admin panel for a fashion house in Akwa Ibom.",
+    "identities": [
+      "ai-engineer",
+      "project-manager"
+    ],
+    "objective": "Give a small fashion house one place to show its work, take orders and bookings, and manage all of it without a developer. The owner, not the builder, has to be able to change every product, price and photograph.",
+    "summary": "A full-stack e-commerce site for PowerFashion, a fashion house in Akwa Ibom, Nigeria. Customers browse ready-to-wear, fabrics and accessories, book bespoke appointments, and pay by card or order over WhatsApp. Staff run the catalogue, orders, bookings, reviews and media from a built-in admin panel.",
+    "problem": "The business sold through WhatsApp and word of mouth: no catalogue a customer could browse, no record of orders in one place, and no way to take payment online. An off-the-shelf store would not cover bespoke tailoring, which is booked by appointment rather than added to a cart.",
+    "approach": "Build the shop and the back office as one application. The public side covers the catalogue, lookbook collections, cart and checkout, and a booking form for the bespoke atelier. WhatsApp ordering stays as a first-class route, because that is how the customers already buy. Everything a customer sees is editable from the admin panel.",
+    "method": "Next.js App Router with server actions on Prisma and PostgreSQL. Card payments go through Paystack and Flutterwave, each with server-side verification and a webhook, so an order is only marked paid when the provider confirms it. Admin and customer sessions are separate signed cookies, and customers can also sign in with Google. Media uploads go straight from the browser to blob storage in production, which avoids the request-size limit on serverless functions.",
+    "outcome": "Deployed and serving the live catalogue from a hosted database. The admin panel covers products, collections, orders, bookings, inquiries, customers, reviews, media, users, settings and analytics.",
+    "nextSteps": [
+      "Move the site onto the business's own domain and point the canonical URL and sitemap at it.",
+      "Add order-status emails, so a customer hears when an order is confirmed and dispatched.",
+      "Add automated tests around checkout and the payment webhooks."
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Motion",
+      "Prisma",
+      "PostgreSQL",
+      "Paystack",
+      "Flutterwave",
+      "Vercel Blob"
+    ],
+    "metrics": [
+      {
+        "label": "Admin sections",
+        "value": "11",
+        "method": "Products, collections, orders, bookings, inquiries, customers, reviews, media, users, settings and analytics."
+      },
+      {
+        "label": "Payment providers",
+        "value": "2",
+        "method": "Paystack and Flutterwave, each with server-side verification and a webhook."
+      },
+      {
+        "label": "Data models",
+        "value": "11",
+        "method": "Models in the Prisma schema."
+      }
+    ],
+    "links": [
+      {
+        "label": "Repository",
+        "href": "https://github.com/ediomoesu445-glitch/powerfashion",
+        "kind": "repo"
+      },
+      {
+        "label": "Live site",
+        "href": "https://powerfashion.vercel.app",
+        "kind": "demo"
+      }
+    ],
+    "status": "shipped",
+    "date": "2026-12",
+    "started": "2026-06",
+    "featured": true
+  },
+  {
+    "slug": "examination-malpractice-study",
+    "order": 8,
     "title": "Causes and Situational Prevention of Examination Malpractice",
     "tagline": "A B.Sc. research study on examination malpractice in school mathematics, using survey data and inferential statistics.",
     "identities": [

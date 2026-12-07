@@ -35,7 +35,8 @@
     "highlights": [
       "Computer-vision models from dataset to deployed endpoint",
       "Training and inference pipelines that survive real data",
-      "FastAPI services, containerised and documented"
+      "FastAPI services, containerised and documented",
+      "Full-stack web applications shipped with Next.js, Prisma and PostgreSQL"
     ],
     "code": "ML",
     "icon": "BrainCircuit"

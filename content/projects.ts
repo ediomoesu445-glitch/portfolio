@@ -5,7 +5,7 @@ import projectsData from "./data/projects.json";
 // This module types it and is the import every page still uses.
 
 /**
- * The six portfolio case studies.
+ * The portfolio case studies.
  *
  * Every figure is transcribed from a committed result file in the source
  * repository - a CSV under `reports/`, a per-well manifest, or `REPORT.md`.
