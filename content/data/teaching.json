@@ -1,42 +1,46 @@
 {
-  "intro": "I taught mathematics and physics at secondary level, ran the ICT lab and the clubs that used it, and mentored students through their assessments. The aim is not syllabus coverage - it is getting a student from a formula they can reproduce to reasoning they can apply somewhere the formula was never mentioned.",
+  "intro": "I have taught mathematics and related subjects at secondary level, led ICT and Science Clubs, and managed a school's ICT infrastructure. I am a Certified Teacher with the Teachers Registration Council of Nigeria.",
   "approach": [
     {
-      "title": "Computational thinking as a habit",
-      "detail": "Coding fundamentals and robotics in the ICT and Science Clubs, taught as transferable reasoning rather than as a unit to be examined and forgotten."
-    },
-    {
       "title": "Quantitative reasoning, not recall",
-      "detail": "Lesson materials built to strengthen quantitative reasoning across algebra, calculus, trigonometry and statistics - the parts students most often learn as procedure without meaning."
+      "detail": "Lesson materials developed to strengthen quantitative reasoning across algebra, calculus, trigonometry and statistics."
     },
     {
-      "title": "The lab has to work",
-      "detail": "Running the ICT lab and its equipment so that both classroom instruction and club activities could actually happen. Teaching technology with broken technology teaches the wrong lesson."
+      "title": "Learning by building",
+      "detail": "Coding, robotics, multimedia design and scientific inquiry taught through club projects, competitions and exhibitions."
+    },
+    {
+      "title": "Data-informed teaching",
+      "detail": "Student performance data - test scores, attendance and grades - analysed into termly reports that flag where intervention is needed."
     }
   ],
   "subjects": [
     {
-      "name": "Mathematics",
-      "detail": "Secondary level - algebra, calculus, trigonometry and statistics, at Wells International School."
+      "name": "Mathematics & Further Mathematics",
+      "detail": "Secondary level - algebra, calculus, trigonometry and statistics - at Wells International School, and mathematics at Notre Dame Shalom School."
     },
     {
       "name": "Physics",
-      "detail": "Secondary level, alongside mathematics."
+      "detail": "Secondary level, at Wells International School."
     },
     {
-      "name": "ICT & computational thinking",
-      "detail": "Coding fundamentals and robotics, delivered through the ICT and Science Clubs."
+      "name": "Geography, Government & Technical Drawing",
+      "detail": "Also taught at Wells International School."
+    },
+    {
+      "name": "ICT",
+      "detail": "Coding, robotics and multimedia design, delivered through the ICT and Science Clubs."
     }
   ],
   "clubs": [
     {
       "name": "ICT & Science Clubs",
       "role": "Head - Wells International School",
-      "summary": "Introduced students to coding fundamentals and robotics projects to build early computational-thinking skills, and kept the lab and equipment running for them. TODO(metric): how many students took part."
+      "summary": "Mentored students in coding, robotics, multimedia design and scientific inquiry, and coordinated projects, competitions and exhibitions."
     }
   ],
   "mentorship": [
-    "Mentored students preparing for internal mathematics and science assessments, through structured practice sessions rather than ad-hoc revision.",
-    "TODO(content): an outcome you would stand behind - a result, a progression, a student who went on to something specific."
+    "Mentored students in coding, robotics, multimedia design and scientific inquiry through the ICT and Science Clubs.",
+    "Trained school staff on digital reporting tools at Notre Dame Shalom School, to embed data-informed decision-making."
   ]
 }

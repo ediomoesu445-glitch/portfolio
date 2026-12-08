@@ -1,17 +1,20 @@
 [
   {
-    "label": "Programming",
+    "label": "Software engineering",
     "identities": [
-      "data-scientist",
-      "ai-engineer"
+      "ai-engineer",
+      "data-scientist"
     ],
     "items": [
       "Python",
-      "TypeScript",
       "SQL",
       "Java",
       "C",
-      "MySQL"
+      "TypeScript",
+      "REST API design (FastAPI)",
+      "Web apps (Next.js, Streamlit, Gradio)",
+      "MySQL & relational database design",
+      "Git version control"
     ]
   },
   {
@@ -22,46 +25,15 @@
     ],
     "items": [
       "Supervised & unsupervised learning",
+      "Gradient boosting (LightGBM)",
+      "PCA / multivariate statistical process control (MSPC)",
       "Feature engineering",
-      "Model building",
-      "Evaluation & selection",
-      "Optimization",
+      "Model evaluation, selection & optimization",
       "End-to-end ML workflows"
     ]
   },
   {
-    "label": "Computer vision",
-    "identities": [
-      "ai-engineer"
-    ],
-    "items": [
-      "Image preprocessing & augmentation",
-      "CNNs",
-      "Transfer learning",
-      "Image classification & object detection",
-      "Visual defect & anomaly detection",
-      "Grad-CAM explainability",
-      "OpenCV"
-    ]
-  },
-  {
-    "label": "Web & backend engineering",
-    "identities": [
-      "ai-engineer",
-      "project-manager"
-    ],
-    "items": [
-      "Next.js & React",
-      "FastAPI",
-      "REST APIs",
-      "PostgreSQL & Prisma",
-      "Authentication & role-based access",
-      "Payment integration (Paystack, Flutterwave)",
-      "Deployment on Vercel"
-    ]
-  },
-  {
-    "label": "Statistical modelling",
+    "label": "Statistics & mathematics",
     "identities": [
       "researcher",
       "data-scientist",
@@ -73,26 +45,17 @@
       "Hypothesis testing",
       "Regression",
       "Time-series forecasting",
-      "A/B testing"
-    ]
-  },
-  {
-    "label": "Mathematical foundations",
-    "identities": [
-      "researcher",
-      "data-scientist",
-      "educator"
-    ],
-    "items": [
+      "A/B testing",
+      "Survey design",
       "Linear algebra",
-      "Calculus & differential equations",
+      "Calculus",
       "Optimization",
       "Numerical analysis",
       "Operations research"
     ]
   },
   {
-    "label": "Energy sector & domain knowledge",
+    "label": "Energy domain knowledge",
     "identities": [
       "data-scientist"
     ],
@@ -110,58 +73,46 @@
       "ai-engineer"
     ],
     "items": [
-      "Data preprocessing & cleaning",
+      "Data cleaning",
       "EDA",
       "Data mining & extraction",
       "Large-scale dataset management",
+      "Automated reporting pipelines",
       "Data governance"
     ]
   },
   {
-    "label": "Tools & ecosystem",
+    "label": "Tools & productivity",
     "identities": [
       "data-scientist",
       "ai-engineer",
       "project-manager"
     ],
     "items": [
-      "Python data-science stack",
       "Jupyter",
-      "Git",
-      "Relational databases",
+      "Git/GitHub",
       "Power BI",
       "Tableau",
       "Excel",
-      "Dashboards"
+      "Google Sheets",
+      "Microsoft Office",
+      "QuickBooks",
+      "Photo & video editing",
+      "Graphics & digital-media tools"
     ]
   },
   {
-    "label": "Teaching & communication",
+    "label": "Leadership & coordination",
     "identities": [
-      "educator",
-      "leader"
-    ],
-    "items": [
-      "Mathematics instruction",
-      "Physics instruction",
-      "ICT & robotics",
-      "Computational thinking",
-      "Mentorship",
-      "Insight communication for non-technical audiences"
-    ]
-  },
-  {
-    "label": "Delivery & coordination",
-    "identities": [
+      "leader",
       "project-manager",
-      "leader"
+      "educator"
     ],
     "items": [
-      "End-to-end event delivery",
-      "Monitoring & evaluation",
-      "Budget oversight",
-      "Stakeholder engagement",
-      "Post-event reporting"
+      "Stakeholder & partnership management",
+      "Project management & coordination",
+      "Monitoring & evaluation (M&E)",
+      "Dashboards & automated reporting"
     ]
   }
 ]

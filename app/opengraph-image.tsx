@@ -62,7 +62,7 @@ export default function OpengraphImage() {
             maxWidth: 960,
           }}
         >
-          Energy-sector analytics, machine learning and computer vision - with the
+          Energy-sector analytics, machine learning and working software - with the
           number I can defend, not the flattering one.
         </div>
       </div>

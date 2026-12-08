@@ -54,7 +54,7 @@ const typeScale = [
   { name: "small", className: "text-sm text-ink-muted" },
 ];
 
-const pipeline = projects.find((p) => p.slug === "pipeline-defect-detection")!;
+const core = projects.find((p) => p.slug === "core-anomaly-detection")!;
 const fraud = projects.find((p) => p.slug === "ghost-transaction-detection")!;
 
 export default function DesignSystemPage() {
@@ -184,12 +184,12 @@ export default function DesignSystemPage() {
       >
         <div className="grid gap-8 md:grid-cols-2">
           <MediaFrame
-            media={pipeline.media![0]}
+            media={core.media![0]}
             aspect="3 / 4"
-            caption="Grad-CAM overlays per class, lifted from reports/figures/."
+            caption="MSPC control charts, lifted from the project's own figures."
           />
           <MediaFrame
-            media={pipeline.media!.at(-1)!}
+            media={core.media!.at(-1)!}
             aspect="3 / 4"
             caption="A recording that has not been captured yet."
           />
@@ -207,21 +207,20 @@ export default function DesignSystemPage() {
         <div className="max-w-xl">
           <BeforeAfterSlider
             aspect="1 / 1"
-            label="Reveal the motion-blurred input"
+            label="Reveal the alarm state"
             before={{
-              src: "/media/pipeline-defect-detection/input-crazing-clean.jpg",
-              alt: "A crazing defect on a clean, sharply imaged steel surface.",
-              label: "clean",
+              src: "/media/core-anomaly-detection/dashboard-overview.png",
+              alt: "Overview panel of the monitoring dashboard.",
+              label: "overview",
             }}
             after={{
-              src: "/media/pipeline-defect-detection/input-crazing-motion-blur-severe.png",
-              alt: "The same crazing defect under severe simulated motion blur.",
-              label: "motion blur, severe",
+              src: "/media/core-anomaly-detection/live-simulation-alarm.png",
+              alt: "The live simulation dashboard with an active alarm.",
+              label: "alarm",
             }}
           />
           <p className="text-ink-muted mt-4 max-w-prose text-sm">
-            The same input, clean and under severe motion blur. Accuracy across all
-            corrupted conditions falls to 67.83% from 99.63%.
+            The monitoring dashboard at rest and with an alarm raised.
           </p>
         </div>
       </Section>
@@ -257,13 +256,11 @@ export default function DesignSystemPage() {
         tone="subtle"
       >
         <Marquee
-          items={[...pipeline.stack, ...fraud.stack, "FastAPI", "Docker"].map(
-            (item) => (
-              <Pill key={item} size="md">
-                {item}
-              </Pill>
-            ),
-          )}
+          items={[...core.stack, ...fraud.stack, "FastAPI", "Next.js"].map((item) => (
+            <Pill key={item} size="md">
+              {item}
+            </Pill>
+          ))}
         />
       </Section>
 

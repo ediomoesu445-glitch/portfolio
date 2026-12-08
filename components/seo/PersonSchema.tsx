@@ -43,7 +43,7 @@ export function PersonSchema() {
       "Anomaly detection",
       "Fraud detection",
       "Time-series forecasting",
-      "Computer vision",
+      "Full-stack development",
       "Statistical modelling",
       "Mathematics education",
     ],

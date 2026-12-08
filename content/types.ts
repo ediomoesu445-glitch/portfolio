@@ -90,7 +90,6 @@ export interface ProjectMedia {
 export type MotionAssetId =
   | "anomaly-events"
   | "anomaly-timeseries"
-  | "gradcam-slider"
   | "transaction-graph"
   | "dashboard-mock"
   | "findings-chart";

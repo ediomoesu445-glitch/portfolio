@@ -34,9 +34,10 @@ const quickStats = [
     method: "Anomaly detection · LightGBM tier, at a 1.32% false-alarm rate.",
   },
   {
-    label: "Lab-to-field accuracy drop",
-    value: "31.80 pp",
-    method: "Pipeline defect detection · across 21 corrupted conditions.",
+    label: "Autoencoder false-flag rate",
+    value: "33.44%",
+    superseded: "1.00%",
+    method: "Digital twin · drilling anomaly detector, on held-out normal operation.",
   },
   {
     label: "Best forecast skill",

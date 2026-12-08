@@ -27,7 +27,6 @@ const MEDIA_KINDS = ["image", "video", "lottie"];
 const MOTION_ASSETS = [
   "anomaly-events",
   "anomaly-timeseries",
-  "gradcam-slider",
   "transaction-graph",
   "dashboard-mock",
   "findings-chart",

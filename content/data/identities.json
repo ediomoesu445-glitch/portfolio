@@ -2,14 +2,13 @@
   {
     "id": "researcher",
     "label": "Researcher",
-    "title": "Researcher - Mathematics, Statistical Modelling, AI and Education",
-    "summary": "Applied research across mathematics and statistical modelling, machine learning and computer vision, and survey-based education research. Each project here produced a finding about method, not just a model.",
+    "title": "Researcher - Statistical Modelling, Machine Learning and Education",
+    "summary": "Applied research across mathematics, statistical modelling, machine learning and survey-based education research. Each project here produced a finding about method, not just a model.",
     "highlights": [
       "Statistical modelling and hypothesis testing on a mathematics foundation",
-      "Diagnostics that catch a dataset artefact before it becomes a claim",
-      "Calibration and baselines treated as the result, not the preamble",
       "Survey design, primary data collection and inferential testing",
-      "Negative results published rather than buried"
+      "Experiment design and A/B testing",
+      "Model evaluation scored against honest baselines"
     ],
     "code": "RS",
     "icon": "Microscope"
@@ -17,26 +16,25 @@
   {
     "id": "data-scientist",
     "label": "Data Scientist",
-    "title": "Data Scientist - Energy & Regulatory Analytics",
-    "summary": "Regulatory analytics for oil & gas: forecasting, anomaly detection and fraud signals on midstream and downstream data.",
+    "title": "Data Scientist - Energy Finance & Regulatory Analytics",
+    "summary": "Energy and regulatory analytics for oil and gas: forecasting, anomaly detection and fraud signals on budget, transaction and operational data.",
     "highlights": [
-      "Revenue and volume forecasting on regulatory datasets",
-      "Anomaly and fraud detection across transaction and metering records",
-      "Analysis that turns raw filings into decisions finance teams can defend"
+      "Production and demand forecasting",
+      "Anomaly and fraud detection on transaction and process data",
+      "Dashboards and automated reports that turn data into decision-ready insight"
     ],
     "code": "DS",
     "icon": "LineChart"
   },
   {
     "id": "ai-engineer",
-    "label": "AI/ML & Backend",
-    "title": "AI/ML & Backend Engineer",
-    "summary": "Computer vision and ML workflows, plus the APIs and services that serve them in production.",
+    "label": "AI/ML & Software",
+    "title": "AI/ML Engineer & Full-Stack Developer",
+    "summary": "Machine-learning workflows end to end, plus the APIs and web apps that put them in front of people.",
     "highlights": [
-      "Computer-vision models from dataset to deployed endpoint",
-      "Training and inference pipelines that survive real data",
-      "FastAPI services, containerised and documented",
-      "Full-stack web applications shipped with Next.js, Prisma and PostgreSQL"
+      "End-to-end ML workflows: feature engineering, model development and evaluation",
+      "REST APIs with FastAPI and interactive demos in Streamlit and Gradio",
+      "Full-stack web applications in TypeScript and Next.js, deployed and in use"
     ],
     "code": "ML",
     "icon": "BrainCircuit"
@@ -45,11 +43,11 @@
     "id": "educator",
     "label": "Educator",
     "title": "Educator - Mathematics, ICT & Computational Thinking",
-    "summary": "Teaching and mentorship that gets students from formulas to reasoning they can actually apply.",
+    "summary": "Secondary-level teaching in mathematics and ICT, and club leadership in coding, robotics and scientific inquiry.",
     "highlights": [
-      "Mathematics and ICT instruction",
-      "Computational thinking taught as a transferable habit, not a syllabus",
-      "One-to-one mentorship alongside classroom teaching"
+      "Mathematics, Further Mathematics and Physics instruction",
+      "ICT and Science Clubs: coding, robotics and multimedia design",
+      "Certified Teacher (TRCN)"
     ],
     "code": "ED",
     "icon": "GraduationCap"
@@ -60,9 +58,9 @@
     "title": "Emerging Leader - Student Government, Convening & Community",
     "summary": "Student-government service, conference convening, and community and media leadership.",
     "highlights": [
-      "Student-government leadership and representation",
-      "Convening conferences end to end",
-      "Community organising and media leadership"
+      "Students' Union President and National Students' Parliament Senator",
+      "Convener of the Synergy Conference",
+      "Community programmes and media team leadership"
     ],
     "code": "LD",
     "icon": "Users"
@@ -70,12 +68,12 @@
   {
     "id": "project-manager",
     "label": "Project Manager",
-    "title": "Project Manager - Programs, Events & Technical Builds",
-    "summary": "End-to-end coordination of programs, events and technical builds - scope, schedule, stakeholders, delivery.",
+    "title": "Project Manager - Programmes, Events & Software Builds",
+    "summary": "Coordination of programmes, events and software builds - stakeholders, logistics, monitoring and reporting.",
     "highlights": [
-      "Programs and events run from planning through delivery",
-      "Technical builds coordinated across contributors",
-      "Stakeholder communication that keeps scope honest"
+      "Conference delivery from speaker sourcing to post-event reporting",
+      "Monitoring and evaluation for community programmes",
+      "Stakeholder and partnership management"
     ],
     "code": "PM",
     "icon": "KanbanSquare"

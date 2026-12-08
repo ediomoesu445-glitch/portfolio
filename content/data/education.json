@@ -2,11 +2,12 @@
   {
     "institution": "University of the People",
     "credential": "B.Sc. Computer Science (in progress)",
-    "location": "California, United States",
+    "location": "Pasadena, California, USA (online)",
     "start": "2025-08",
     "end": null,
     "details": [
-      "Studied alongside full-time work: data structures and software design, algorithms and complexity, discrete mathematics, computer systems fundamentals and software engineering principles."
+      "Current standing: Excellent.",
+      "Coursework: machine-learning workflows, data science, statistical modelling, algorithms and data structures, databases, Python/Java/C, discrete mathematics, computational complexity, operating systems and networking."
     ]
   },
   {
@@ -17,8 +18,8 @@
     "end": "2025-12",
     "details": [
       "Second Class Honours (Upper Division).",
-      "Thesis: causes and situational prevention of examination malpractice in school mathematics in Nsit Ibom Local Government Area.",
-      "Relevant coursework: predictive modelling, statistical analysis and probability, data analytics, optimization, operations research, numerical analysis, computational mathematics."
+      "Thesis: Causes and Situational Prevention of Examination Malpractice in School Mathematics in Nsit Ibom LGA.",
+      "Coursework: statistics and probability, predictive modelling, data analytics, optimization, operations research, numerical analysis, computational mathematics, differential equations, cryptography."
     ]
   }
 ]

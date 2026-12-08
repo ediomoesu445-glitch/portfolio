@@ -14,7 +14,7 @@ const ordered = [...projects].sort((a, b) => a.order - b.order);
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Energy-sector analytics and machine-learning projects: fraud and anomaly detection, computer vision for pipeline inspection, production forecasting and a digital twin.",
+    "Energy-sector analytics and machine-learning projects: fraud and anomaly detection, production forecasting and a digital twin, plus full-stack web applications.",
 };
 
 export default function ProjectsPage() {

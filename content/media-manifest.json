@@ -78,41 +78,5 @@
   "/media/headshot.jpg": {
     "height": 800,
     "width": 800
-  },
-  "/media/pipeline-defect-detection/confusion-matrix.png": {
-    "height": 975,
-    "width": 1200
-  },
-  "/media/pipeline-defect-detection/gradcam-by-class.png": {
-    "height": 1600,
-    "width": 1067
-  },
-  "/media/pipeline-defect-detection/gradcam-failures.png": {
-    "height": 600,
-    "width": 1200
-  },
-  "/media/pipeline-defect-detection/gradcam-overlay.png": {
-    "height": 234,
-    "width": 234
-  },
-  "/media/pipeline-defect-detection/gradcam-raw.png": {
-    "height": 234,
-    "width": 235
-  },
-  "/media/pipeline-defect-detection/input-crazing-clean.jpg": {
-    "height": 200,
-    "width": 200
-  },
-  "/media/pipeline-defect-detection/input-crazing-motion-blur-severe.png": {
-    "height": 200,
-    "width": 200
-  },
-  "/media/pipeline-defect-detection/robustness-examples.png": {
-    "height": 800,
-    "width": 1600
-  },
-  "/media/pipeline-defect-detection/robustness-heatmap.png": {
-    "height": 900,
-    "width": 1050
   }
 }

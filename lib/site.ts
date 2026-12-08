@@ -4,7 +4,7 @@ export const siteConfig = {
   name: profile.name,
   title: `${profile.name} - ${profile.headline}`,
   description:
-    "Data scientist working on energy and regulatory analytics; AI/ML and backend engineer; educator; emerging leader; project manager. Based in Abuja, Nigeria.",
+    "Data scientist and AI/ML engineer working on energy finance and regulatory analytics, statistical modelling and full-stack software; emerging leader and educator. Based in Abuja, Nigeria.",
   /** Set NEXT_PUBLIC_SITE_URL in production for absolute OG/canonical URLs. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   ogImage: "/images/og-default.png",
